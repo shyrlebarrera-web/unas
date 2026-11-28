@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shyrle Elaine · Diseña tus uñas</title>
+<meta name="description" content="Arma el diseño de tus uñas y mándaselo a Shyrle.">
+<meta property="og:title" content="Shyrle Elaine · Diseña tus uñas 💅">
+<meta property="og:description" content="Elige forma, estilo, color y diseño, y mándaselo a Shyrle.">
+<meta property="og:image" content="https://shyrleelaine.com/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#160A22">
+<link rel="icon" href="https://shyrleelaine.com/icon-512.png">
+<link rel="apple-touch-icon" href="https://shyrleelaine.com/icon-180.png">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com">
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#160A22;overflow:hidden}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+  .cargando{position:fixed;inset:0;display:grid;place-items:center;color:#F7EEF8;font:700 17px system-ui,sans-serif;text-align:center}
+  .cargando b{display:block;font-size:42px;margin-bottom:8px}
+</style>
+</head>
+<body>
+<div class="cargando"><div><b>💅</b>Preparando tu diseñador…</div></div>
+<iframe id="app" title="Diseña tus uñas" allow="clipboard-write"></iframe>
+<script>
+  // Diseñador de uñas de Shyrle Elaine (cada clienta recibe su link personal)
+  var URL_APP = 'https://script.google.com/macros/s/AKfycbw10gjH3pxLfX0UsVsCyHsevtVuFs5Fx2AoqJmxriaioN4UzQoQDggGUvpywjNAyoA/exec';
+  document.getElementById('app').src = URL_APP + (location.search || '');
+</script>
+</body>
+</html>
